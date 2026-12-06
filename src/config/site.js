@@ -109,13 +109,13 @@ export const CATEGORIES = [
   {
     slug: 'male-kittens',
     name: 'Male Maine Coon Kittens',
-    description: 'Available boys: Shadow (Black Smoke, 8 Weeks), Stormy (Black, Ginger & White Calico, 5 Weeks), and Rocky (Ginger Red Tabby Polydactyl, 8 Weeks).',
+    description: 'Available boys: Shadow (Black Smoke, 8 Weeks) and Rocky (Ginger Red Tabby Polydactyl, 8 Weeks).',
     image: '/assets/aistudio/IMG_0143_d5b8df73.jpeg',
   },
   {
     slug: 'female-kittens',
     name: 'Female Maine Coon Kittens',
-    description: 'Available girls: Lulu (Blue Tortie Tabby & White, 8 Weeks), Coco (Slate Blue Smoke, 8 Weeks), and Spider (Solid Jet-Black, 5 Weeks).',
+    description: 'Available girls: Sheyla (Black, Ginger & White Calico, 5 Weeks), Lulu (Blue Tortie Tabby & White, 8 Weeks), Coco (Slate Blue Smoke, 8 Weeks), and Spider (Solid Jet-Black, 5 Weeks).',
     image: '/assets/aistudio/IMG_0146_47dd328c.jpeg',
   },
   {
@@ -130,7 +130,7 @@ export const PRODUCTS = [
   {
     slug: 'shadow-black-male',
     name: 'Shadow — Black Smoke Male',
-    price: 3500,
+    price: 2000,
     deposit: 1000,
     category: 'male-kittens',
     categories: ['male-kittens'],
@@ -148,14 +148,14 @@ export const PRODUCTS = [
     readyDate: 'Ready for Adoption Now',
   },
   {
-    slug: 'stormy-calico-kitten',
-    name: 'Stormy — Black, Ginger & White Calico',
-    price: 2500,
+    slug: 'sheyla-calico-kitten',
+    name: 'Sheyla — Black, Ginger & White Calico Female',
+    price: 1750,
     deposit: 1000,
-    category: 'male-kittens',
-    categories: ['male-kittens'],
-    shortDescription: '5-week-old tri-color calico kitten with jet-black & copper-ginger markings, snowy-white nose blaze, white paws with pink beans, black lynx ear tips, and bright sky-blue eyes.',
-    description: 'Stormy is a striking 5-week-old tri-color Calico Maine Coon kitten showcased in these exact photos at just 5 weeks of age—tiny enough to fit comfortably in one hand with classic baby sky-blue eyes and a fluffy double-textured coat. Stormy features a bold jet-black mask over the left eye and lower back, a warm copper-ginger patch over the right cheek and shoulder flank, and an immaculate snowy-white facial blaze blending into fluffy white whisker pads, chin, chest, and white boots with bubble-gum pink nose leather and pink toe beans. Tall jet-black ears crowned with long lynx ear tips complete the classic European Maine Coon look. Comes with pedigree ancestry certificate, health record booklet, desexing, microchip, and customized kitten starter pack when ready to depart.',
+    category: 'female-kittens',
+    categories: ['female-kittens'],
+    shortDescription: '5-week-old tri-color calico female with jet-black & copper-ginger markings, snowy-white nose blaze, white paws with pink beans, black lynx ear tips, and bright sky-blue eyes.',
+    description: 'Sheyla is a striking 5-week-old tri-color Calico Maine Coon female kitten showcased in these exact photos at just 5 weeks of age—tiny enough to fit comfortably in one hand with classic baby sky-blue eyes and a fluffy double-textured coat. Sheyla features a bold jet-black mask over the left eye and lower back, a warm copper-ginger patch over the right cheek and shoulder flank, and an immaculate snowy-white facial blaze blending into fluffy white whisker pads, chin, chest, and white boots with bubble-gum pink nose leather and pink toe beans. Tall jet-black ears crowned with long lynx ear tips complete her classic European Maine Coon look. Comes with pedigree ancestry certificate, health record booklet, desexing, microchip, and customized kitten starter pack when ready to depart.',
     badge: 'Available',
     images: [
       '/assets/aistudio/IMG_0211_3873a41a.JPG',
@@ -164,14 +164,14 @@ export const PRODUCTS = [
     ],
     featured: true,
     color: 'Black, Ginger & White Calico',
-    gender: 'Male',
+    gender: 'Female',
     age: '5 Weeks',
     readyDate: 'Ready for Adoption Now',
   },
   {
     slug: 'lulu-silver-classic-tabby-female',
     name: 'Lulu — Blue Tortie Tabby & White Female',
-    price: 2100,
+    price: 1500,
     deposit: 750,
     category: 'female-kittens',
     categories: ['female-kittens'],
@@ -192,7 +192,7 @@ export const PRODUCTS = [
   {
     slug: 'coco-blue-smoke-female',
     name: 'Coco — Slate Blue Smoke Female',
-    price: 1650,
+    price: 1250,
     deposit: 750,
     category: 'female-kittens',
     categories: ['female-kittens'],
@@ -212,7 +212,7 @@ export const PRODUCTS = [
   {
     slug: 'rocky-red-solid-polydactyl-male',
     name: 'Rocky — Ginger Red Tabby Polydactyl Male',
-    price: 1200,
+    price: 1000,
     deposit: 750,
     category: 'champion-bloodline',
     categories: ['male-kittens', 'champion-bloodline'],
@@ -232,7 +232,7 @@ export const PRODUCTS = [
   {
     slug: 'spider-european-tortie-female',
     name: 'Spider — Solid Jet-Black Female',
-    price: 2000,
+    price: 800,
     deposit: 750,
     category: 'champion-bloodline',
     categories: ['female-kittens', 'champion-bloodline'],
@@ -278,7 +278,7 @@ export const POSTS = [
 When looking to welcome a purebred Maine Coon kitten into your Australian home, understanding the true cost and what it reflects is essential for making an informed, ethical decision.
 
 ### Average Maine Coon Kitten Prices in Australia
-At Maine Coon Heaven, our pedigreed companion Maine Coon kittens range from $1,200 to $3,500 AUD, making certified healthy champion-line gentle giants accessible to loving family homes. Rare coat colors or champion-line kittens range up to $3,500 AUD, and a reservation deposit ($750 AUD standard, or $1,000 AUD for Shadow and Stormy) secures your chosen kitten and applies directly toward the total adoption fee.
+At Maine Coon Heaven, our pedigreed companion Maine Coon kittens range from $800 to $2,000 AUD, making certified healthy champion-line gentle giants accessible to loving family homes. Rare coat colors or champion-line kittens range up to $2,000 AUD, and a reservation deposit ($750 AUD standard, or $1,000 AUD for Shadow and Sheyla) secures your chosen kitten and applies directly toward the total adoption fee.
 
 ### What Is Included in the Adoption Price?
 A transparent, ethical cattery like Maine Coon Heaven includes significant health and veterinary investments in the upfront fee:
@@ -372,11 +372,11 @@ export const PAGES = {
 export const FAQ = [
   {
     question: 'How can I buy a Maine Coon in Australia?',
-    answer: 'To buy a Maine Coon cat in Australia through Maine Coon Heaven Australia, browse our available Maine Coon kittens for sale, select Reserve Kitten or contact our Sydney cattery on WhatsApp, confirm your adoption agreement with a reservation deposit ($750 AUD standard or $1,000 AUD for Shadow and Stormy), and schedule collection or free insured transport to Sydney, Melbourne, Canberra, Perth, NSW, or Adelaide.'
+    answer: 'To buy a Maine Coon cat in Australia through Maine Coon Heaven Australia, browse our available Maine Coon kittens for sale, select Reserve Kitten or contact our Sydney cattery on WhatsApp, confirm your adoption agreement with a reservation deposit ($750 AUD standard or $1,000 AUD for Shadow and Sheyla), and schedule collection or free insured transport to Sydney, Melbourne, Canberra, Perth, NSW, or Adelaide.'
   },
   {
     question: 'How much is a Maine Coon kitten in Australia?',
-    answer: 'Purebred, pedigree Maine Coon kittens in Australia from Maine Coon Heaven range between $1,200 and $3,500 AUD. A reservation deposit ($750 AUD, or $1,000 AUD for Shadow and Stormy) holds your chosen kitten and goes toward your total adoption fee, which includes complete desexing, microchipping, full vaccinations, DNA health screening for HCM/SMA/PKDef, official pedigree papers, and nationwide transport.'
+    answer: 'Purebred, pedigree Maine Coon kittens in Australia from Maine Coon Heaven range between $800 and $2,000 AUD. A reservation deposit ($750 AUD, or $1,000 AUD for Shadow and Sheyla) holds your chosen kitten and goes toward your total adoption fee, which includes complete desexing, microchipping, full vaccinations, DNA health screening for HCM/SMA/PKDef, official pedigree papers, and nationwide transport.'
   },
   {
     question: 'Do you deliver Maine Coon kittens to Sydney, Melbourne, Canberra, Perth, NSW & Adelaide?',

@@ -82,8 +82,8 @@ export default function HomePage() {
       makesOffer: {
         '@type': 'AggregateOffer',
         priceCurrency: SITE.currency,
-        lowPrice: 1200,
-        highPrice: 3500,
+        lowPrice: 800,
+        highPrice: 2000,
         offerCount: PRODUCTS.length,
       },
       aggregateRating: {
